@@ -1,0 +1,140 @@
+ @import url('https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&family=Shadows+Into+Light&display=swap');
+
+ :root {
+     --azul: #5676D7;
+     --bg: #E9DED0;
+ }
+
+ * {
+     box-sizing: border-box;
+ }
+
+ body {
+     background: var(--bg);
+     font-family: "Gloria Hallelujah", cursive;
+     margin: 0;
+ }
+
+ /* ===== BLOCO LADO A LADO, CENTRALIZADO ===== */
+ .side-by-side {
+     display: flex;
+     flex-direction: row;
+     /* imagem à esquerda, texto à direita */
+     align-items: center;
+     /* alinha pela mesma altura */
+     justify-content: center;
+     /* centraliza o par dentro do bloco */
+     gap: 40px;
+     max-width: min(1100px, 92vw);
+     /* limita largura do conjunto */
+     margin: 60px auto;
+     /* centraliza o bloco na página */
+     padding: 0 20px;
+ }
+
+ /* Força a imagem a não herdar estilos globais que quebrem o layout */
+ .side-by-side>img {
+     display: block !important;
+     width: clamp(200px, 28vw, 320px) !important;
+     /* largura controlada */
+     height: auto !important;
+     margin: 0 !important;
+     /* remove margin: auto de estilos globais */
+     flex: 0 0 auto;
+ }
+
+ .side-by-side>.text {
+     color: var(--azul);
+     font-size: clamp(16px, 3vw, 24px);
+     line-height: 1.35;
+     text-align: left;
+     margin: 0 !important;
+     /* evita margens herdadas */
+     max-width: 600px;
+     /* conforto de leitura */
+     flex: 0 1 600px;
+ }
+
+ .menu {
+     display: flex;
+     justify-content: center;
+     padding: 80px;
+ }
+
+ .menu ul {
+     list-style: none;
+     display: flex;
+     gap: 110px;
+     margin: 0;
+     padding: 0;
+ }
+
+ .menu a {
+     text-decoration: none;
+     color: #5676D7;
+     font-size: clamp(16px, 4vw, 24px);
+     transition: color 0.3s;
+ }
+
+ .menu a:hover {
+     text-decoration: underline;
+ }
+
+ /* MEDIA QUERY PARA TELAS PEQUENAS */
+ @media (max-width: 600px) {
+     .menu {
+         padding: 1rem;
+     }
+
+     .menu a {
+         font-size: 16px;
+     }
+
+ }
+
+ /* MEDIA QUERY PARA TELAS PEQUENAS */
+ @media (max-width: 768px) {
+     .menu {
+         padding: 50px;
+         /* reduz o padding */
+     }
+
+     .menu ul {
+         gap: 30px;
+         /* reduz o espaçamento entre links */
+         flex-wrap: wrap;
+         /* permite quebrar linha se necessário */
+     }
+ }
+
+ @media (max-width: 480px) {
+     .menu {
+         padding: 20px;
+         /* ainda menor */
+     }
+
+     .menu ul {
+         gap: 20px;
+         /* gap menor para caber na tela */
+     }
+ }
+
+/* unvisited link */
+.link:link {
+  color: var(--azul);
+}
+
+/* visited link */
+.link:visited {
+  color:rgb(0, 0, 167);
+}
+
+/* mouse over link */
+.link:hover {
+  color: rgb(47, 154, 247);
+}
+
+/* selected link */
+.link:active {
+  color: rgb(0, 102, 255);
+}

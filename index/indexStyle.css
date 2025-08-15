@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&family=Shadows+Into+Light&display=swap');
+
+body {
+    background-color: #E9DED0;
+    font-family: "Gloria Hallelujah", cursive;
+    font-style: normal;
+    margin: 0;
+    padding: 0;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    padding: 80px;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 110px;
+    margin: 0;
+    padding: 0;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #5676D7;
+    font-size: clamp(16px, 4vw, 24px);
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+img {
+    display: block;
+    max-width: 300px;
+    width: 80%;
+    margin: 30px auto 70px;
+}
+
+p {
+    text-align: center;
+    font-size: clamp(16px, 4vw, 24px);
+    color: #5676D7;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* MEDIA QUERY PARA TELAS PEQUENAS */
+@media (max-width: 768px) {
+    .menu {
+        padding: 50px; /* reduz o padding */
+    }
+
+    .menu ul {
+        gap: 30px; /* reduz o espaçamento entre links */
+        flex-wrap: wrap; /* permite quebrar linha se necessário */
+    }
+
+    img {
+        max-width: 200px; /* reduz tamanho máximo da imagem */
+    }
+
+    p {
+        font-size: clamp(14px, 4vw, 20px); /* fonte menor */
+        max-width: 90%; /* mais adaptável em telas pequenas */
+    }
+}
+
+@media (max-width: 480px) {
+    .menu {
+        padding: 20px; /* ainda menor */
+    }
+
+    .menu ul {
+        gap: 20px; /* gap menor para caber na tela */
+    }
+
+    img {
+        max-width: 150px;
+    }
+
+    p {
+        font-size: clamp(12px, 4vw, 18px);
+    }
+}

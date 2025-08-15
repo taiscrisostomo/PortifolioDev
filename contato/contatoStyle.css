@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&family=Shadows+Into+Light&display=swap');
+
+body {
+    background-color: #E9DED0;
+    font-family: "Gloria Hallelujah", cursive;
+    margin: 0;
+    padding: 0;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    padding: 80px;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 110px;
+    margin: 0;
+    padding: 0;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #5676D7;
+    font-size: clamp(16px, 4vw, 24px);
+    transition: color 0.3s;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+/* Container centralizado verticalmente na tela */
+.centralizador {
+    display: flex;
+    flex-direction: column;      /* cada contato em uma linha */
+    justify-content: center;     /* centraliza verticalmente */
+    align-items: center;         /* centraliza horizontalmente o bloco */
+    height: 50vh;               /* ocupa toda altura da tela */
+    gap: 25px;                   /* espaço entre os itens */
+    padding: 0 20px;
+}
+
+/* Cada linha: ícone à esquerda, texto à direita */
+.contato-item {
+    display: flex;
+    align-items: center;         /* alinha ícone e texto verticalmente */
+    gap: 20px;                   /* espaço entre ícone e texto */
+    width: 300px;                /* largura fixa do bloco */
+}
+
+/* Ícones */
+.contato-item img {
+    width: 40px;
+    height: auto;
+    flex-shrink: 0;              /* impede deformação */
+}
+
+/* Texto */
+.contato-item p {
+    font-size: clamp(18px, 2.5vw, 24px);
+    color: #5676D7;
+    margin: 0;
+    text-align: left;            /* texto à direita do ícone */
+    flex: 1;                     /* ocupa o restante da linha */
+}
+ /* MEDIA QUERY PARA TELAS PEQUENAS */
+ @media (max-width: 600px) {
+     .menu {
+         padding: 1rem;
+     }
+
+     .menu a {
+         font-size: 16px;
+     }
+
+ }
+
+ /* MEDIA QUERY PARA TELAS PEQUENAS */
+ @media (max-width: 768px) {
+     .menu {
+         padding: 50px;
+         /* reduz o padding */
+     }
+
+     .menu ul {
+         gap: 30px;
+         /* reduz o espaçamento entre links */
+         flex-wrap: wrap;
+         /* permite quebrar linha se necessário */
+     }
+ }
+
+ @media (max-width: 480px) {
+     .menu {
+         padding: 20px;
+         /* ainda menor */
+     }
+
+     .menu ul {
+         gap: 20px;
+         /* gap menor para caber na tela */
+     }
+ }
